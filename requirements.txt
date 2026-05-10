@@ -1,0 +1,5 @@
+fitparse
+duckdb
+pandas
+openpyxl
+

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Data\\\\Mohan\\\\codeprojects\\\\fitnessagent\\\\sampledata\\\\01\\\\01\" -File | Select-Object Name, @{Name=\"Size\\(bytes\\)\";Expression={$_.Length}})",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

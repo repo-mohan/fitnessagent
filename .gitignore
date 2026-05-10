@@ -1,0 +1,5 @@
+*.duckdb
+/sampledata
+.venv/
+__pycache__/
+.env
