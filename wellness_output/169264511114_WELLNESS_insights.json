@@ -1,0 +1,116 @@
+{
+  "source_file": "169264511114_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:45:10.617652+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-07T18:22:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2313,
+    "local_timestamp_raw": 1042053720,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.057
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.193
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-07T18:22:00",
+        "resting_heart_rate_bpm": 64,
+        "current_day_resting_hr_bpm": 68
+      },
+      {
+        "timestamp": "2023-01-07T18:24:00",
+        "resting_heart_rate_bpm": 64,
+        "current_day_resting_hr_bpm": 68
+      }
+    ],
+    "final_resting_hr_bpm": 64,
+    "final_current_day_resting_hr_bpm": 68
+  },
+  "heart_rate_stats": {
+    "total_readings": 2,
+    "mean_bpm": 93.5,
+    "min_bpm": 93,
+    "max_bpm": 94,
+    "std_bpm": 0.7,
+    "pct_below_60_bpm": 0.0,
+    "pct_60_80_bpm": 0.0,
+    "pct_above_80_bpm": 100.0
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-07T18:22:00",
+    "monitoring_window_end": "2023-01-07T18:24:00",
+    "monitoring_duration_minutes": 2.0,
+    "total_steps": 4892,
+    "total_distance_m": 3708.52,
+    "total_active_calories_kcal": 1630.0,
+    "sedentary_interval_count": 2,
+    "by_activity_type": {
+      "generic": {
+        "interval_count": 2,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 31124,
+        "total_calories_kcal": 1348.0
+      },
+      "running": {
+        "interval_count": 2,
+        "total_steps": 32,
+        "total_distance_m": 38.88,
+        "total_active_time_s": 120,
+        "total_calories_kcal": 8.0
+      },
+      "sedentary": {
+        "interval_count": 2,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 2,
+        "total_steps": 4860,
+        "total_distance_m": 3669.64,
+        "total_active_time_s": 5776,
+        "total_calories_kcal": 274.0
+      }
+    }
+  },
+  "stress": {},
+  "events": {},
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 64 bpm is within normal range."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "4892 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2313 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "warn",
+      "message": "No sustained low-stress windows detected \u2014 may indicate fragmented or light sleep during this period."
+    }
+  ]
+}

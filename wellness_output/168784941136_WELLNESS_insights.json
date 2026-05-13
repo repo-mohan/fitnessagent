@@ -1,0 +1,219 @@
+{
+  "source_file": "168784941136_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:45:03.114109+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-04T12:54:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2308,
+    "local_timestamp_raw": 1041774840,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.0568
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.192
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-04T12:54:00",
+        "resting_heart_rate_bpm": 71,
+        "current_day_resting_hr_bpm": 69
+      },
+      {
+        "timestamp": "2023-01-04T14:04:00",
+        "resting_heart_rate_bpm": 71,
+        "current_day_resting_hr_bpm": 69
+      }
+    ],
+    "final_resting_hr_bpm": 71,
+    "final_current_day_resting_hr_bpm": 69
+  },
+  "heart_rate_stats": {
+    "total_readings": 61,
+    "mean_bpm": 96.5,
+    "min_bpm": 67,
+    "max_bpm": 147,
+    "std_bpm": 16.1,
+    "pct_below_60_bpm": 0.0,
+    "pct_60_80_bpm": 18.0,
+    "pct_above_80_bpm": 82.0
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-04T12:54:00",
+    "monitoring_window_end": "2023-01-04T14:04:00",
+    "monitoring_duration_minutes": 70.0,
+    "total_steps": 6024,
+    "total_distance_m": 4598.25,
+    "total_active_calories_kcal": 1040.0,
+    "sedentary_interval_count": 12,
+    "by_activity_type": {
+      "generic": {
+        "interval_count": 2,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 14740,
+        "total_calories_kcal": 640.0
+      },
+      "running": {
+        "interval_count": 2,
+        "total_steps": 108,
+        "total_distance_m": 131.2,
+        "total_active_time_s": 124,
+        "total_calories_kcal": 6.0
+      },
+      "sedentary": {
+        "interval_count": 12,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 2,
+        "total_steps": 5916,
+        "total_distance_m": 4467.05,
+        "total_active_time_s": 7366,
+        "total_calories_kcal": 394.0
+      }
+    }
+  },
+  "stress": {
+    "total_readings": 65,
+    "valid_readings": 41,
+    "off_wrist_readings": 24,
+    "mean_stress": 79.0,
+    "min_stress": 50,
+    "max_stress": 92,
+    "std_stress": 9.6,
+    "bucket_distribution": {
+      "pct_resting": 0.0,
+      "pct_low": 2.4,
+      "pct_medium": 22.0,
+      "pct_high": 75.6
+    },
+    "deep_rest_windows": [],
+    "deep_rest_window_count": 0
+  },
+  "events": {
+    "total_transitions": 12,
+    "movement_episodes": 7,
+    "mean_movement_duration_seconds": 120.0,
+    "max_movement_duration_seconds": 300,
+    "transitions": [
+      {
+        "timestamp": "2023-01-04T12:57:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:01:00",
+        "detected_activity": "nan",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:08:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:09:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:11:00",
+        "detected_activity": "nan",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:39:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:40:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:43:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:44:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T13:57:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T14:02:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T14:03:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 71 bpm is within normal range."
+    },
+    {
+      "category": "heart_rate",
+      "level": "warn",
+      "message": "Peak HR of 147 bpm during monitoring window \u2014 check for brief arousal events."
+    },
+    {
+      "category": "stress",
+      "level": "alert",
+      "message": "Mean stress of 79.0 is high. Persistent high stress during sleep/rest may indicate poor recovery."
+    },
+    {
+      "category": "stress",
+      "level": "warn",
+      "message": "Peak stress reached 92 \u2014 correlate with HR spike to identify arousal events."
+    },
+    {
+      "category": "data_quality",
+      "level": "warn",
+      "message": "37% of stress readings are off-wrist \u2014 consider tightening the watch band for overnight wear."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "6024 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2308 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "warn",
+      "message": "No sustained low-stress windows detected \u2014 may indicate fragmented or light sleep during this period."
+    }
+  ]
+}

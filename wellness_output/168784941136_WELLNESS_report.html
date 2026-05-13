@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Wellness Report – 2023-01-04</title>
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+       background: #f5f7fa; color: #1a1a2e; font-size: 14px; }
+.page { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
+h1 { font-size: 22px; font-weight: 700; color: #0f3460; margin-bottom: 4px; }
+h2 { font-size: 15px; font-weight: 600; color: #16213e; margin: 20px 0 10px; }
+h3 { font-size: 13px; font-weight: 600; color: #334155; margin: 12px 0 6px; }
+.subtitle { color: #666; font-size: 12px; margin-bottom: 20px; }
+.card { background: #fff; border-radius: 10px; padding: 16px;
+        box-shadow: 0 1px 4px rgba(0,0,0,.08); margin-bottom: 16px; }
+.metrics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap: 12px; margin-bottom:16px; }
+.metric-card { background: #fff; border-radius: 10px; padding: 14px 16px;
+               box-shadow: 0 1px 4px rgba(0,0,0,.08); text-align: center; }
+.metric-value { font-size: 26px; font-weight: 700; color: #0f3460; }
+.metric-label { font-size: 11px; color: #888; margin-top: 4px; text-transform: uppercase; letter-spacing: .5px; }
+.metric-sub   { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+.insight { display: flex; align-items: flex-start; gap: 10px; padding: 10px 14px;
+           border-radius: 8px; margin-bottom: 8px; }
+.insight.info  { background: #eef6ff; border-left: 4px solid #3b82f6; }
+.insight.warn  { background: #fffbeb; border-left: 4px solid #f59e0b; }
+.insight.alert { background: #fef2f2; border-left: 4px solid #ef4444; }
+.insight-badge { font-size: 10px; font-weight: 700; text-transform: uppercase;
+                 padding: 2px 6px; border-radius: 4px; white-space: nowrap; margin-top: 2px; }
+.badge-info  { background: #bfdbfe; color: #1d4ed8; }
+.badge-warn  { background: #fde68a; color: #92400e; }
+.badge-alert { background: #fecaca; color: #991b1b; }
+.insight-cat { font-size: 10px; color: #aaa; margin-bottom: 2px; text-transform: uppercase; }
+.insight-msg { font-size: 13px; line-height: 1.4; flex: 1; }
+.bar-wrap { margin: 6px 0; }
+.bar-label { display: flex; justify-content: space-between; font-size: 12px;
+             color: #555; margin-bottom: 2px; }
+.bar-track { background: #e5e7eb; border-radius: 4px; height: 10px; overflow: hidden; }
+.bar-fill  { height: 100%; border-radius: 4px; }
+.resting-bar { background: #34d399; }
+.low-bar     { background: #60a5fa; }
+.medium-bar  { background: #f59e0b; }
+.high-bar    { background: #ef4444; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: #f1f5f9; text-align: left; padding: 8px 10px; font-weight: 600;
+     color: #475569; border-bottom: 2px solid #e2e8f0; }
+td { padding: 7px 10px; border-bottom: 1px solid #f1f5f9; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #f8fafc; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+@media (max-width: 640px) { .two-col, .three-col { grid-template-columns: 1fr; } }
+.footer { text-align: center; font-size: 11px; color: #bbb; margin-top: 24px; }
+.trend-pill { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px;
+              border-radius:20px; margin-left:6px; }
+.trend-rising  { background:#fee2e2; color:#b91c1c; }
+.trend-falling { background:#dcfce7; color:#166534; }
+.trend-stable  { background:#f1f5f9; color:#475569; }
+.highlight-card { border-radius:10px; padding:14px 16px; text-align:center;
+                  box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.highlight-best  { background: #f0fdf4; border: 1px solid #86efac; }
+.highlight-worst { background: #fff7ed; border: 1px solid #fdba74; }
+.highlight-active { background: #eff6ff; border: 1px solid #93c5fd; }
+.highlight-date  { font-size:18px; font-weight:700; color:#0f3460; }
+.highlight-label { font-size:11px; color:#888; margin-top:4px; text-transform:uppercase; }
+.sparkline-wrap  { margin-top:8px; }
+.sparkline-title { font-size:11px; color:#94a3b8; margin-bottom:4px; text-transform:uppercase; letter-spacing:.5px; }
+.sparkline       { display:flex; align-items:flex-end; gap:3px; height:56px; padding:0 2px; }
+.sparkline-bar   { flex:1; border-radius:2px 2px 0 0; min-height:3px; cursor:default; }
+.spark-dates     { display:flex; justify-content:space-between; font-size:9px; color:#cbd5e1; margin-top:2px; }
+hr.section { border:none; border-top:1px solid #e2e8f0; margin: 20px 0; }
+</style>
+</head>
+<body><div class="page">
+  <h1>Garmin Wellness Report</h1>
+  <p class="subtitle">168784941136_WELLNESS.fit &nbsp;|&nbsp; 2023-01-04 &nbsp;|&nbsp; vivo_move_hr &nbsp;|&nbsp; Processed 2026-05-12 12:45:03 UTC</p>
+
+  <h2>Key Metrics</h2>
+  <div class="metrics-grid"><div class="metric-card"><div class="metric-value">71.0</div><div class="metric-label">Resting HR (bpm)</div></div><div class="metric-card"><div class="metric-value">96.5</div><div class="metric-label">Mean HR (bpm)</div></div><div class="metric-card"><div class="metric-value">79.0</div><div class="metric-label">Mean Stress</div></div><div class="metric-card"><div class="metric-value">6024.0</div><div class="metric-label">Steps</div></div><div class="metric-card"><div class="metric-value">2308.0</div><div class="metric-label">RMR (kcal/day)</div></div><div class="metric-card"><div class="metric-value">4598.0</div><div class="metric-label">Distance (m)</div></div><div class="metric-card"><div class="metric-value">70.0</div><div class="metric-label">Duration (min)</div></div><div class="metric-card"><div class="metric-value">0.0</div><div class="metric-label">Deep Rest Windows</div></div></div>
+
+  <h2>Insights <span class="insight-badge badge-alert">1 alert</span> <span class="insight-badge badge-warn">4 warnings</span></h2>
+  <div class="card"><div class="insight info"><div class="insight-msg"><div class="insight-cat">heart_rate</div>Resting HR 71 bpm is within normal range.</div><span class="insight-badge badge-info">info</span></div><div class="insight warn"><div class="insight-msg"><div class="insight-cat">heart_rate</div>Peak HR of 147 bpm during monitoring window — check for brief arousal events.</div><span class="insight-badge badge-warn">warn</span></div><div class="insight alert"><div class="insight-msg"><div class="insight-cat">stress</div>Mean stress of 79.0 is high. Persistent high stress during sleep/rest may indicate poor recovery.</div><span class="insight-badge badge-alert">alert</span></div><div class="insight warn"><div class="insight-msg"><div class="insight-cat">stress</div>Peak stress reached 92 — correlate with HR spike to identify arousal events.</div><span class="insight-badge badge-warn">warn</span></div><div class="insight warn"><div class="insight-msg"><div class="insight-cat">data_quality</div>37% of stress readings are off-wrist — consider tightening the watch band for overnight wear.</div><span class="insight-badge badge-warn">warn</span></div><div class="insight info"><div class="insight-msg"><div class="insight-cat">activity</div>6024 steps recorded during monitoring window (early morning or pre-sleep movement).</div><span class="insight-badge badge-info">info</span></div><div class="insight info"><div class="insight-msg"><div class="insight-cat">metabolism</div>Device-estimated resting metabolic rate: 2308 kcal/day.</div><span class="insight-badge badge-info">info</span></div><div class="insight warn"><div class="insight-msg"><div class="insight-cat">recovery</div>No sustained low-stress windows detected — may indicate fragmented or light sleep during this period.</div><span class="insight-badge badge-warn">warn</span></div></div>
+
+  <div class="two-col">
+    <div>
+      <h2>Heart Rate</h2>
+      <div class="card">
+        <table>
+          <tr><th>Metric</th><th>Value</th></tr>
+          <tr><td>Total readings</td><td>61.0</td></tr>
+          <tr><td>Mean</td><td>96.5 bpm</td></tr>
+          <tr><td>Min / Max</td><td>67.0 / 147.0 bpm</td></tr>
+          <tr><td>Std dev</td><td>16.1 bpm</td></tr>
+        </table>
+        <br><div class="bar-wrap">
+      <div class="bar-label"><span>Below 60 bpm</span><span>0.0%</span></div>
+      <div class="bar-track"><div class="bar-fill resting-bar" style="width:0.0%"></div></div>
+    </div><div class="bar-wrap">
+      <div class="bar-label"><span>60–80 bpm</span><span>18.0%</span></div>
+      <div class="bar-track"><div class="bar-fill low-bar" style="width:18.0%"></div></div>
+    </div><div class="bar-wrap">
+      <div class="bar-label"><span>Above 80 bpm</span><span>82.0%</span></div>
+      <div class="bar-track"><div class="bar-fill medium-bar" style="width:82.0%"></div></div>
+    </div>
+      </div>
+    </div>
+    <div>
+      <h2>Stress</h2>
+      <div class="card">
+        <table>
+          <tr><th>Metric</th><th>Value</th></tr>
+          <tr><td>Valid / Total</td><td>41.0 / 65.0</td></tr>
+          <tr><td>Off-wrist</td><td>24.0</td></tr>
+          <tr><td>Mean / Std dev</td><td>79.0 / 9.6</td></tr>
+          <tr><td>Min / Max</td><td>50.0 / 92.0</td></tr>
+        </table>
+        <br><div class="bar-wrap">
+      <div class="bar-label"><span>Resting (0–25)</span><span>0.0%</span></div>
+      <div class="bar-track"><div class="bar-fill resting-bar" style="width:0.0%"></div></div>
+    </div><div class="bar-wrap">
+      <div class="bar-label"><span>Low (26–50)</span><span>2.4%</span></div>
+      <div class="bar-track"><div class="bar-fill low-bar" style="width:2.4%"></div></div>
+    </div><div class="bar-wrap">
+      <div class="bar-label"><span>Medium (51–75)</span><span>22.0%</span></div>
+      <div class="bar-track"><div class="bar-fill medium-bar" style="width:22.0%"></div></div>
+    </div><div class="bar-wrap">
+      <div class="bar-label"><span>High (76–100)</span><span>75.6%</span></div>
+      <div class="bar-track"><div class="bar-fill high-bar" style="width:75.6%"></div></div>
+    </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Deep Rest / Recovery Windows</h2>
+  <div class="card"><p style='color:#888;font-size:13px'>No sustained low-stress windows detected.</p></div>
+
+  <h2>Activity Summary</h2>
+  <div class="card">
+    <table>
+      <tr><th>Activity Type</th><th>Intervals</th><th>Steps</th><th>Distance</th><th>Active Time</th><th>Calories</th></tr>
+      <tr><td>generic</td><td>2</td><td>0</td><td>0 m</td><td>14740 s</td><td>640.0 kcal</td></tr><tr><td>running</td><td>2</td><td>108</td><td>131 m</td><td>124 s</td><td>6.0 kcal</td></tr><tr><td>sedentary</td><td>12</td><td>0</td><td>0 m</td><td>0 s</td><td>0.0 kcal</td></tr><tr><td>walking</td><td>2</td><td>5916</td><td>4467 m</td><td>7366 s</td><td>394.0 kcal</td></tr>
+    </table>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h2>Resting HR Snapshots</h2>
+      <div class="card"><table><tr><th>Time</th><th>Resting HR</th><th>Current Day RHR</th></tr><tr><td>12:54:00</td><td>71 bpm</td><td>69 bpm</td></tr><tr><td>14:04:00</td><td>71 bpm</td><td>69 bpm</td></tr></table></div>
+    </div>
+    <div>
+      <h2>Device &amp; File Info</h2>
+      <div class="card">
+        <table>
+          <tr><th>Field</th><th>Value</th></tr>
+          <tr><td>Device</td><td>vivo_move_hr</td></tr>
+          <tr><td>Manufacturer</td><td>garmin</td></tr>
+          <tr><td>Serial</td><td>3339272482</td></tr>
+          <tr><td>SW Version</td><td>4.8</td></tr>
+          <tr><td>RMR</td><td>2308.0 kcal/day</td></tr>
+          <tr><td>Movement episodes</td><td>7.0</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <p class="footer">Generated by garmin_fit_analyser.py &nbsp;|&nbsp; 2026-05-12 12:45:03 UTC</p>
+</div></body></html>

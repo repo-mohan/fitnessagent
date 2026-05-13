@@ -1,0 +1,152 @@
+{
+  "source_file": "168418411736_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:44:59.280358+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-02T05:15:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2308,
+    "local_timestamp_raw": 1041574500,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.0568
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.192
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-02T05:15:00",
+        "resting_heart_rate_bpm": 74,
+        "current_day_resting_hr_bpm": 69
+      },
+      {
+        "timestamp": "2023-01-02T05:17:00",
+        "resting_heart_rate_bpm": 74,
+        "current_day_resting_hr_bpm": 69
+      }
+    ],
+    "final_resting_hr_bpm": 74,
+    "final_current_day_resting_hr_bpm": 69
+  },
+  "heart_rate_stats": {
+    "total_readings": 2,
+    "mean_bpm": 99.0,
+    "min_bpm": 91,
+    "max_bpm": 107,
+    "std_bpm": 11.3,
+    "pct_below_60_bpm": 0.0,
+    "pct_60_80_bpm": 0.0,
+    "pct_above_80_bpm": 100.0
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-02T05:15:00",
+    "monitoring_window_end": "2023-01-02T05:17:00",
+    "monitoring_duration_minutes": 2.0,
+    "total_steps": 52,
+    "total_distance_m": 39.27,
+    "total_active_calories_kcal": 21.0,
+    "sedentary_interval_count": 1,
+    "by_activity_type": {
+      "generic": {
+        "interval_count": 2,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 360,
+        "total_calories_kcal": 12.0
+      },
+      "sedentary": {
+        "interval_count": 1,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 2,
+        "total_steps": 52,
+        "total_distance_m": 39.27,
+        "total_active_time_s": 180,
+        "total_calories_kcal": 9.0
+      }
+    }
+  },
+  "stress": {
+    "total_readings": 2,
+    "valid_readings": 1,
+    "off_wrist_readings": 1,
+    "mean_stress": 58.0,
+    "min_stress": 58,
+    "max_stress": 58,
+    "std_stress": NaN,
+    "bucket_distribution": {
+      "pct_resting": 0.0,
+      "pct_low": 0.0,
+      "pct_medium": 100.0,
+      "pct_high": 0.0
+    },
+    "deep_rest_windows": [],
+    "deep_rest_window_count": 0
+  },
+  "events": {
+    "total_transitions": 2,
+    "movement_episodes": 1,
+    "mean_movement_duration_seconds": 60.0,
+    "max_movement_duration_seconds": 60,
+    "transitions": [
+      {
+        "timestamp": "2023-01-02T05:16:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-02T05:17:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 74 bpm is within normal range."
+    },
+    {
+      "category": "stress",
+      "level": "warn",
+      "message": "Mean stress of 58.0 is moderate \u2014 some rest disruption likely."
+    },
+    {
+      "category": "data_quality",
+      "level": "warn",
+      "message": "50% of stress readings are off-wrist \u2014 consider tightening the watch band for overnight wear."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "52 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2308 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "warn",
+      "message": "No sustained low-stress windows detected \u2014 may indicate fragmented or light sleep during this period."
+    }
+  ]
+}

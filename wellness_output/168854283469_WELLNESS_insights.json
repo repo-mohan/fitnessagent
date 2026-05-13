@@ -1,0 +1,194 @@
+{
+  "source_file": "168854283469_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:45:03.967753+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-04T23:00:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2308,
+    "local_timestamp_raw": 1041811200,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.0568
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.192
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-05T01:04:00",
+        "resting_heart_rate_bpm": 70,
+        "current_day_resting_hr_bpm": 72
+      }
+    ],
+    "final_resting_hr_bpm": 70,
+    "final_current_day_resting_hr_bpm": 72
+  },
+  "heart_rate_stats": {
+    "total_readings": 98,
+    "mean_bpm": 70.2,
+    "min_bpm": 51,
+    "max_bpm": 84,
+    "std_bpm": 8.9,
+    "pct_below_60_bpm": 17.3,
+    "pct_60_80_bpm": 73.5,
+    "pct_above_80_bpm": 9.2
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-04T23:04:00",
+    "monitoring_window_end": "2023-01-05T01:04:00",
+    "monitoring_duration_minutes": 120.0,
+    "total_steps": 38,
+    "total_distance_m": 28.69,
+    "total_active_calories_kcal": 0.0,
+    "sedentary_interval_count": 27,
+    "by_activity_type": {
+      "sedentary": {
+        "interval_count": 27,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 1,
+        "total_steps": 38,
+        "total_distance_m": 28.69,
+        "total_active_time_s": 60,
+        "total_calories_kcal": 0.0
+      }
+    }
+  },
+  "stress": {
+    "total_readings": 124,
+    "valid_readings": 106,
+    "off_wrist_readings": 18,
+    "mean_stress": 26.8,
+    "min_stress": 0,
+    "max_stress": 64,
+    "std_stress": 14.7,
+    "bucket_distribution": {
+      "pct_resting": 42.5,
+      "pct_low": 50.9,
+      "pct_medium": 6.6,
+      "pct_high": 0.0
+    },
+    "deep_rest_windows": [
+      {
+        "start": "2023-01-04T23:01:00",
+        "end": "2023-01-04T23:21:00",
+        "duration_minutes": 20.0,
+        "mean_stress": 10.8
+      },
+      {
+        "start": "2023-01-04T23:23:00",
+        "end": "2023-01-04T23:25:00",
+        "duration_minutes": 2.0,
+        "mean_stress": 23.7
+      },
+      {
+        "start": "2023-01-05T00:49:00",
+        "end": "2023-01-05T01:04:00",
+        "duration_minutes": 15.0,
+        "mean_stress": 12.9
+      }
+    ],
+    "deep_rest_window_count": 3
+  },
+  "events": {
+    "total_transitions": 10,
+    "movement_episodes": 5,
+    "mean_movement_duration_seconds": 1740.0,
+    "max_movement_duration_seconds": 5340,
+    "transitions": [
+      {
+        "timestamp": "2023-01-04T23:01:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T23:02:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T23:10:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T23:11:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T23:28:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-04T23:29:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T00:58:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T00:59:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T01:01:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T01:02:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 70 bpm is within normal range."
+    },
+    {
+      "category": "stress",
+      "level": "info",
+      "message": "Mean stress of 26.8 indicates good rest quality."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "38 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2308 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "info",
+      "message": "3 sustained low-stress window(s) detected \u2014 indicates periods of deep rest or recovery."
+    }
+  ]
+}

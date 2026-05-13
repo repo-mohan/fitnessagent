@@ -1,0 +1,381 @@
+{
+  "source_file": "169024623193_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:45:06.552083+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-05T23:00:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2308,
+    "local_timestamp_raw": 1041897600,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.0568
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.192
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-06T05:34:00",
+        "resting_heart_rate_bpm": 65,
+        "current_day_resting_hr_bpm": 62
+      }
+    ],
+    "final_resting_hr_bpm": 65,
+    "final_current_day_resting_hr_bpm": 62
+  },
+  "heart_rate_stats": {
+    "total_readings": 327,
+    "mean_bpm": 81.4,
+    "min_bpm": 52,
+    "max_bpm": 122,
+    "std_bpm": 12.6,
+    "pct_below_60_bpm": 5.2,
+    "pct_60_80_bpm": 36.1,
+    "pct_above_80_bpm": 58.7
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-05T23:05:00",
+    "monitoring_window_end": "2023-01-06T05:34:00",
+    "monitoring_duration_minutes": 389.0,
+    "total_steps": 138,
+    "total_distance_m": 104.22,
+    "total_active_calories_kcal": 44.0,
+    "sedentary_interval_count": 92,
+    "by_activity_type": {
+      "generic": {
+        "interval_count": 1,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 660,
+        "total_calories_kcal": 25.0
+      },
+      "sedentary": {
+        "interval_count": 92,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 1,
+        "total_steps": 138,
+        "total_distance_m": 104.22,
+        "total_active_time_s": 540,
+        "total_calories_kcal": 19.0
+      }
+    }
+  },
+  "stress": {
+    "total_readings": 393,
+    "valid_readings": 361,
+    "off_wrist_readings": 32,
+    "mean_stress": 55.7,
+    "min_stress": 1,
+    "max_stress": 91,
+    "std_stress": 23.5,
+    "bucket_distribution": {
+      "pct_resting": 18.3,
+      "pct_low": 13.9,
+      "pct_medium": 46.8,
+      "pct_high": 21.1
+    },
+    "deep_rest_windows": [
+      {
+        "start": "2023-01-06T00:46:00",
+        "end": "2023-01-06T01:17:00",
+        "duration_minutes": 31.0,
+        "mean_stress": 14.0
+      },
+      {
+        "start": "2023-01-06T01:19:00",
+        "end": "2023-01-06T01:23:00",
+        "duration_minutes": 4.0,
+        "mean_stress": 16.6
+      },
+      {
+        "start": "2023-01-06T01:36:00",
+        "end": "2023-01-06T01:40:00",
+        "duration_minutes": 4.0,
+        "mean_stress": 11.0
+      },
+      {
+        "start": "2023-01-06T01:43:00",
+        "end": "2023-01-06T01:47:00",
+        "duration_minutes": 4.0,
+        "mean_stress": 17.0
+      },
+      {
+        "start": "2023-01-06T01:50:00",
+        "end": "2023-01-06T01:58:00",
+        "duration_minutes": 8.0,
+        "mean_stress": 14.8
+      },
+      {
+        "start": "2023-01-06T03:42:00",
+        "end": "2023-01-06T03:44:00",
+        "duration_minutes": 2.0,
+        "mean_stress": 23.3
+      },
+      {
+        "start": "2023-01-06T03:47:00",
+        "end": "2023-01-06T03:49:00",
+        "duration_minutes": 2.0,
+        "mean_stress": 23.0
+      },
+      {
+        "start": "2023-01-06T03:53:00",
+        "end": "2023-01-06T03:55:00",
+        "duration_minutes": 2.0,
+        "mean_stress": 19.7
+      }
+    ],
+    "deep_rest_window_count": 8
+  },
+  "events": {
+    "total_transitions": 38,
+    "movement_episodes": 19,
+    "mean_movement_duration_seconds": 1173.3,
+    "max_movement_duration_seconds": 4620,
+    "transitions": [
+      {
+        "timestamp": "2023-01-05T23:03:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T23:04:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T23:06:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T23:07:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T23:28:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-05T23:29:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T00:03:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T00:04:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T00:56:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T00:58:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:17:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:19:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:27:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:28:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:36:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:37:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:45:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:46:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:55:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T01:56:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T02:18:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T02:36:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T03:53:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T03:54:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:04:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:05:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:13:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:15:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:34:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:35:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:41:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:42:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:44:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T04:45:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T05:05:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T05:06:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T05:33:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T05:34:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 65 bpm is within normal range."
+    },
+    {
+      "category": "heart_rate",
+      "level": "warn",
+      "message": "Peak HR of 122 bpm during monitoring window \u2014 check for brief arousal events."
+    },
+    {
+      "category": "stress",
+      "level": "warn",
+      "message": "Mean stress of 55.7 is moderate \u2014 some rest disruption likely."
+    },
+    {
+      "category": "stress",
+      "level": "warn",
+      "message": "Peak stress reached 91 \u2014 correlate with HR spike to identify arousal events."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "138 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2308 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "info",
+      "message": "8 sustained low-stress window(s) detected \u2014 indicates periods of deep rest or recovery."
+    }
+  ]
+}

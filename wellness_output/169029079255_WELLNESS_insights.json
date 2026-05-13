@@ -1,0 +1,157 @@
+{
+  "source_file": "169029079255_WELLNESS.fit",
+  "processed_at_utc": "2026-05-12T12:45:06.817299+00:00",
+  "metadata": {
+    "device": "vivo_move_hr",
+    "manufacturer": "garmin",
+    "product_id": 2772,
+    "serial_number": 3339272482,
+    "software_version": 4.8,
+    "file_type": "monitoring_b",
+    "file_created_utc": "2023-01-06T05:58:00"
+  },
+  "calibration": {
+    "resting_metabolic_rate_kcal": 2308,
+    "local_timestamp_raw": 1041922680,
+    "activity_calibration": {
+      "walking": {
+        "meters_per_cycle": 1.51,
+        "kcal_per_cycle": 0.0568
+      },
+      "running": {
+        "meters_per_cycle": 2.4296,
+        "kcal_per_cycle": 0.192
+      }
+    }
+  },
+  "resting_hr": {
+    "snapshots": [
+      {
+        "timestamp": "2023-01-06T05:58:00",
+        "resting_heart_rate_bpm": 65,
+        "current_day_resting_hr_bpm": 62
+      },
+      {
+        "timestamp": "2023-01-06T06:14:00",
+        "resting_heart_rate_bpm": 65,
+        "current_day_resting_hr_bpm": 62
+      }
+    ],
+    "final_resting_hr_bpm": 65,
+    "final_current_day_resting_hr_bpm": 62
+  },
+  "heart_rate_stats": {
+    "total_readings": 12,
+    "mean_bpm": 95.8,
+    "min_bpm": 77,
+    "max_bpm": 113,
+    "std_bpm": 8.9,
+    "pct_below_60_bpm": 0.0,
+    "pct_60_80_bpm": 8.3,
+    "pct_above_80_bpm": 91.7
+  },
+  "activity": {
+    "monitoring_window_start": "2023-01-06T05:58:00",
+    "monitoring_window_end": "2023-01-06T06:14:00",
+    "monitoring_duration_minutes": 16.0,
+    "total_steps": 378,
+    "total_distance_m": 285.46,
+    "total_active_calories_kcal": 106.0,
+    "sedentary_interval_count": 7,
+    "by_activity_type": {
+      "generic": {
+        "interval_count": 2,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 1560,
+        "total_calories_kcal": 66.0
+      },
+      "sedentary": {
+        "interval_count": 7,
+        "total_steps": 0,
+        "total_distance_m": 0.0,
+        "total_active_time_s": 0,
+        "total_calories_kcal": 0.0
+      },
+      "walking": {
+        "interval_count": 2,
+        "total_steps": 378,
+        "total_distance_m": 285.46,
+        "total_active_time_s": 1200,
+        "total_calories_kcal": 40.0
+      }
+    }
+  },
+  "stress": {
+    "total_readings": 16,
+    "valid_readings": 15,
+    "off_wrist_readings": 1,
+    "mean_stress": 77.4,
+    "min_stress": 30,
+    "max_stress": 93,
+    "std_stress": 16.0,
+    "bucket_distribution": {
+      "pct_resting": 0.0,
+      "pct_low": 6.7,
+      "pct_medium": 26.7,
+      "pct_high": 66.7
+    },
+    "deep_rest_windows": [],
+    "deep_rest_window_count": 0
+  },
+  "events": {
+    "total_transitions": 2,
+    "movement_episodes": 1,
+    "mean_movement_duration_seconds": 0,
+    "max_movement_duration_seconds": 0,
+    "transitions": [
+      {
+        "timestamp": "2023-01-06T06:09:00",
+        "detected_activity": "sedentary",
+        "event_type": "marker"
+      },
+      {
+        "timestamp": "2023-01-06T06:14:00",
+        "detected_activity": "generic",
+        "event_type": "marker"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "category": "heart_rate",
+      "level": "info",
+      "message": "Resting HR 65 bpm is within normal range."
+    },
+    {
+      "category": "heart_rate",
+      "level": "warn",
+      "message": "Peak HR of 113 bpm during monitoring window \u2014 check for brief arousal events."
+    },
+    {
+      "category": "stress",
+      "level": "alert",
+      "message": "Mean stress of 77.4 is high. Persistent high stress during sleep/rest may indicate poor recovery."
+    },
+    {
+      "category": "stress",
+      "level": "warn",
+      "message": "Peak stress reached 93 \u2014 correlate with HR spike to identify arousal events."
+    },
+    {
+      "category": "activity",
+      "level": "info",
+      "message": "378 steps recorded during monitoring window (early morning or pre-sleep movement)."
+    },
+    {
+      "category": "metabolism",
+      "level": "info",
+      "message": "Device-estimated resting metabolic rate: 2308 kcal/day."
+    },
+    {
+      "category": "recovery",
+      "level": "warn",
+      "message": "No sustained low-stress windows detected \u2014 may indicate fragmented or light sleep during this period."
+    }
+  ]
+}
